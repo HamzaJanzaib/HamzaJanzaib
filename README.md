@@ -1,94 +1,104 @@
-# 👋 Hi, I'm Hamza Janzaib  
-### 🚀 Full Stack Web & Mobile App Developer  
-#### 🌱 SMIT Student | Building scalable Web, Mobile, SaaS & AI-powered applications  
+<!-- ========================= -->
+<!--        HEADER             -->
+<!-- ========================= -->
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=34&duration=2500&pause=800&color=4CAF50&center=true&vCenter=true&width=850&lines=Full+Stack+Developer;Web+%26+Mobile+App+Developer;Building+Scalable+Applications;AI-Powered+Solutions" />
+
+<br/>
+
+</div>
+
+---
+
+# About Me
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Available%20For-Freelance%20Projects-4CAF50?style=for-the-badge&labelColor=0D1117" />
+
+</div>
+
+Passionate **Full Stack Developer** from **Karachi, Pakistan** with 1+ year of experience building scalable Web Apps, SaaS Platforms, Mobile Applications, and AI-integrated solutions.
+
+I specialize in building scalable **Web Applications** (Next.js, React, MERN) and developing **Cross-platform Mobile Apps** (React Native / Expo). I also create **AI-powered Platforms** using LangChain and LangGraph.
+On the backend, I design secure systems, APIs, and microservices using Node.js, Express.js, and NestJS, working with databases like MongoDB and PostgreSQL.
+I deploy production-grade apps using Docker, AWS, and Kubernetes, and monitor infrastructure with tools like Grafana and Prometheus.
+Currently a student at SMIT, aiming to master System Design, DevOps, and Scalable Architecture, and scale my project BooksSpine.
+
+---
+
+##  Tech Stack
 
 <p align="center">
-  <a href="https://github.com/HamzaJanzaib">
-    <img src="https://img.shields.io/badge/GitHub-HamzaJanzaib-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://www.linkedin.com/in/hamza-janzaib-6a6870318/">
-    <img src="https://img.shields.io/badge/LinkedIn-Hamza%20Janzaib-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="mailto:m.hamzajanzaib@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail" />
-  </a>
+  <img src="https://img.shields.io/badge/HTML5-4CAF50?style=for-the-badge&logo=html5&logoColor=0D1117" />
+  <img src="https://img.shields.io/badge/CSS3-4CAF50?style=for-the-badge&logo=css3&logoColor=0D1117" />
+  <img src="https://img.shields.io/badge/JavaScript-4CAF50?style=for-the-badge&logo=javascript&logoColor=0D1117" />
+  <img src="https://img.shields.io/badge/TypeScript-4CAF50?style=for-the-badge&logo=typescript&logoColor=0D1117" />
+  <img src="https://img.shields.io/badge/React.js-4CAF50?style=for-the-badge&logo=react&logoColor=0D1117" />
+  <img src="https://img.shields.io/badge/Next.js-4CAF50?style=for-the-badge&logo=nextdotjs&logoColor=0D1117" />
+  <img src="https://img.shields.io/badge/React_Native-4CAF50?style=for-the-badge&logo=react&logoColor=0D1117" />
+  <img src="https://img.shields.io/badge/TailwindCSS-4CAF50?style=for-the-badge&logo=tailwindcss&logoColor=0D1117" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Node.js-4CAF50?style=for-the-badge&logo=nodedotjs&logoColor=0D1117" />
+  <img src="https://img.shields.io/badge/Express.js-4CAF50?style=for-the-badge&logo=express&logoColor=0D1117" />
+  <img src="https://img.shields.io/badge/NestJS-4CAF50?style=for-the-badge&logo=nestjs&logoColor=0D1117" />
+  <img src="https://img.shields.io/badge/MongoDB-4CAF50?style=for-the-badge&logo=mongodb&logoColor=0D1117" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4CAF50?style=for-the-badge&logo=postgresql&logoColor=0D1117" />
+  <img src="https://img.shields.io/badge/Redis-4CAF50?style=for-the-badge&logo=redis&logoColor=0D1117" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Docker-4CAF50?style=for-the-badge&logo=docker&logoColor=0D1117" />
+  <img src="https://img.shields.io/badge/Kubernetes-4CAF50?style=for-the-badge&logo=kubernetes&logoColor=0D1117" />
+  <img src="https://img.shields.io/badge/AWS-4CAF50?style=for-the-badge&logo=amazonwebservices&logoColor=0D1117" />
+  <img src="https://img.shields.io/badge/Git-4CAF50?style=for-the-badge&logo=git&logoColor=0D1117" />
+  <img src="https://img.shields.io/badge/GitHub-4CAF50?style=for-the-badge&logo=github&logoColor=0D1117" />
+  <img src="https://img.shields.io/badge/Figma-4CAF50?style=for-the-badge&logo=figma&logoColor=0D1117" />
 </p>
 
 ---
 
-# 💼 About Me
-Passionate **Full Stack Developer** from **Karachi, Pakistan** with **1+ year of experience** building scalable **Web Apps, SaaS Platforms, Mobile Applications, and AI-integrated solutions**.
+# Contribution Graph
 
-### 🔥 What I Do:
-- 🌐 Build scalable **Web Applications** (Next.js, React, MERN)
-- 📱 Develop **Cross-platform Mobile Apps** (React Native / Expo)
-- 🧠 Create **AI-powered Platforms** (Google AI, LangChain, LangGraph)
-- 🏢 Engineer **Multi-tenant SaaS Systems**
-- ⚙️ Design secure **Backend Systems, APIs & Microservices**
-- ☁️ Deploy production-grade apps with **Docker, AWS, Kubernetes**
-- 📊 Monitor infrastructure using **Grafana, Prometheus & Logging Tools**
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=HamzaJanzaib&hide_border=true&bg_color=0D1117&color=4CAF50&line=4CAF50&point=FFFFFF" />
+
+</div>
 
 ---
 
-# 🛠️ Tech Stack
+# Connect With Me
 
-## 🎨 Frontend
-- **HTML5, CSS3, JavaScript (ES6+), TypeScript**
-- **React.js, Next.js, React Native (Expo)**
-- **Tailwind CSS, NativeWind, Radix UI**
-- **Framer Motion**
-- **Responsive UI/UX & Performance Optimization**
+<div align="center">
 
-## ⚙️ Backend
-- **Node.js, Express.js, NestJS**
-- **REST APIs, GraphQL**
-- **JWT Auth, OTP Systems, RBAC**
-- **Swagger Documentation**
-- **Clerk, Arcjet Security**
-- **Microservices & SaaS Architecture**
+<a href="https://www.linkedin.com/in/hamza-janzaib-6a6870318/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=4CAF50" />
+</a>
 
-## 🗄️ Database
-- **MongoDB, PostgreSQL, MySQL, SQLite, Redis**
-- **Prisma, Drizzle ORM, Mongoose**
+<a href="https://github.com/HamzaJanzaib" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=4CAF50" />
+</a>
 
-## ☁️ DevOps & Cloud
-- **Docker, Nginx, Kubernetes (K8s)**
-- **AWS (EC2, S3, IAM)**
-- **CI/CD Pipelines**
-- **Kafka**
-- **Grafana & Prometheus**
-- **System Monitoring, Logging & Performance Tracking**
+<a href="mailto:m.hamzajanzaib@gmail.com">
+  <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=4CAF50" />
+</a>
 
-## 🧰 Tools
-- **Git, GitHub**
-- **Figma, Jira, Notion**
-- **Postman, Swagger**
-- **Jest**
-- **Linux CLI**
-- **LangChain, LangGraph**
+</div>
 
 ---
 
-# 🎓 Education
-## 📘 Intermediate (In Progress)  
-**Ziauddin Examination Board, Karachi**  
+<div align="center">
 
-## 📗 Matriculation (Completed)  
-**Green Flag Public School, Karachi**  
+<img src="https://komarev.com/ghpvc/?username=HamzaJanzaib&label=PROFILE%20VIEWS&color=4CAF50&style=for-the-badge" />
 
----
+<br/>
+<br/>
 
-# 🌟 Current Goals
-- 🚀 Master **System Design, DevOps & Scalable Architecture**
-- 📱 Build impactful **SaaS + AI Products**
-- 🌍 Grow as a **Global Full Stack Engineer**
-- 📊 Advance in **Cloud Infrastructure, Kubernetes & Monitoring**
-- 🛒 Scale **BooksSpine** into a premium digital bookstore brand
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2500&pause=800&color=4CAF50&center=true&vCenter=true&width=650&lines=Thanks+For+Visiting!;Building+Modern+Web+Applications;Always+Learning+New+Technologies" />
 
----
-
-# 📬 Connect With Me
-### 📍 Karachi, Pakistan  
-### 📧 m.hamzajanzaib@gmail.com  
-
-> ⚡ “Building scalable digital products with clean code, modern architecture, and real-world impact.”
+</div>
