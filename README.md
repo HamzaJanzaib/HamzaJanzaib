@@ -1,10 +1,11 @@
 <div align="center">
 
-<img src="./assets/hero.jpg" alt="Portfolio banner" width="920" />
+<img src="./assets/banner.jpg" alt="Portfolio banner" width="920" height="201" />
 
 <br/>
+<br/>
 
-<img src="./assets/avatar.jpeg" width="110" height="110" alt="Hamza Janzaib" />
+<img src="./assets/avatar.png" width="120" height="120" alt="Hamza Janzaib" />
 
 # Hamza Janzaib
 
