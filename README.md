@@ -211,44 +211,14 @@ Stats, languages, trophies, and activity — emerald theme · cached ~30m.
 
 ### Highlighted repositories
 
-<table width="100%">
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/HamzaJanzaib/GraphQl" target="_blank" rel="noopener noreferrer">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=HamzaJanzaib&repo=GraphQl&hide_border=true&bg_color=0D1117&title_color=3FB950&icon_color=3FB950&text_color=E6EDF3&cache_seconds=1800" alt="GraphQl" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/HamzaJanzaib/hamza-janzaib" target="_blank" rel="noopener noreferrer">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=HamzaJanzaib&repo=hamza-janzaib&hide_border=true&bg_color=0D1117&title_color=3FB950&icon_color=3FB950&text_color=E6EDF3&cache_seconds=1800" alt="hamza-janzaib" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/HamzaJanzaib/Books-Stores-Multi-Tenant-Ecommerce" target="_blank" rel="noopener noreferrer">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=HamzaJanzaib&repo=Books-Stores-Multi-Tenant-Ecommerce&hide_border=true&bg_color=0D1117&title_color=3FB950&icon_color=3FB950&text_color=E6EDF3&cache_seconds=1800" alt="Books Stores Multi-Tenant Ecommerce" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/HamzaJanzaib/ai-interview-platform" target="_blank" rel="noopener noreferrer">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=HamzaJanzaib&repo=ai-interview-platform&hide_border=true&bg_color=0D1117&title_color=3FB950&icon_color=3FB950&text_color=E6EDF3&cache_seconds=1800" alt="AI Interview Platform" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/HamzaJanzaib/kribb" target="_blank" rel="noopener noreferrer">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=HamzaJanzaib&repo=kribb&hide_border=true&bg_color=0D1117&title_color=3FB950&icon_color=3FB950&text_color=E6EDF3&cache_seconds=1800" alt="kribb" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/HamzaJanzaib/slack-clone" target="_blank" rel="noopener noreferrer">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=HamzaJanzaib&repo=slack-clone&hide_border=true&bg_color=0D1117&title_color=3FB950&icon_color=3FB950&text_color=E6EDF3&cache_seconds=1800" alt="slack-clone" />
-      </a>
-    </td>
-  </tr>
-</table>
+| Repository | Description | Link |
+| --- | --- | --- |
+| **GraphQl** | TypeScript-first GraphQL API learning and implementation repo focused on schema patterns, resolvers, and practical backend integration. | <a href="https://github.com/HamzaJanzaib/GraphQl" target="_blank" rel="noopener noreferrer">Open repo</a> |
+| **hamza-janzaib** | Personal portfolio and tech blog built with Next.js 16, including private admin analytics, better-auth magic-link auth, and Neon-backed data. | <a href="https://github.com/HamzaJanzaib/hamza-janzaib" target="_blank" rel="noopener noreferrer">Open repo</a> |
+| **Books-Stores-Multi-Tenant-Ecommerce** | Multi-tenant Node/Express backend for book stores with JWT/OTP auth, RBAC, Swagger docs, and Docker-based deployment. | <a href="https://github.com/HamzaJanzaib/Books-Stores-Multi-Tenant-Ecommerce" target="_blank" rel="noopener noreferrer">Open repo</a> |
+| **ai-interview-platform** | Full-stack interview practice platform with AI-generated questions, video interviews, realtime chat, and booking workflows. | <a href="https://github.com/HamzaJanzaib/ai-interview-platform" target="_blank" rel="noopener noreferrer">Open repo</a> |
+| **kribb** | Real-estate mobile app in React Native/Expo with authentication, property discovery, filtering, and modern mobile UI patterns. | <a href="https://github.com/HamzaJanzaib/kribb" target="_blank" rel="noopener noreferrer">Open repo</a> |
+| **slack-clone** | Realtime team messaging app inspired by Slack, built with Next.js + Convex for channels, workspaces, and live collaboration. | <a href="https://github.com/HamzaJanzaib/slack-clone" target="_blank" rel="noopener noreferrer">Open repo</a> |
 
 ---
 
