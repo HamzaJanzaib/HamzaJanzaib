@@ -24,10 +24,30 @@
 
 Passionate **Full Stack Web & Mobile** developer from **Karachi, Pakistan**. I ship production apps across **MERN**, **Next.js / NestJS**, multi-tenant **SaaS**, and **AI-powered** products — with a focus on clean system design, performance, and polish.
 
+I build end-to-end products: responsive UIs in **React / Next.js / React Native**, APIs with **Node.js, Express, and NestJS**, and data layers on **PostgreSQL, MongoDB, Redis, and Prisma**. On the ops side I ship with **Docker, AWS, Vercel, and CI/CD**, and I use AI tooling (Cursor, Claude, LangChain) to move faster without sacrificing quality.
+
+### What I work on
+- **Web & SaaS** — multi-tenant backends, dashboards, auth, and admin analytics
+- **Mobile** — cross-platform apps with React Native / Expo
+- **APIs & realtime** — REST, GraphQL, Socket.io, and collaborative apps
+- **AI features** — interview practice, finance insights, content / scheduling tools
+
+### Experience
+| Role | Company | Focus |
+| --- | --- | --- |
+| Full-Stack Developer | <a href="https://brandrevam.com/" target="_blank" rel="noopener noreferrer">BrandRevam</a> | Client web & SaaS (Fiverr / Upwork) — UI, backend, deploy & maintenance |
+| MERN Stack Developer | <a href="https://www.applotech.com/" target="_blank" rel="noopener noreferrer">Applotech</a> | Scalable MERN apps and production software |
+
+Recent client work includes products for **Quickycell, Root, Prepit, OneDMI+, Esnad,** and **The Last Battalion**.
+
+### Beyond the code
+I care about readable architecture, fast delivery loops, and interfaces that feel intentional. Outside shipping features I’m usually learning system design / DevOps patterns, writing on the <a href="https://hamza-janzaib.vercel.app/blog" target="_blank" rel="noopener noreferrer">blog</a>, or refining my <a href="https://hamza-janzaib.vercel.app" target="_blank" rel="noopener noreferrer">portfolio</a>.
+
 Currently building at **<a href="https://brandrevam.com" target="_blank" rel="noopener noreferrer">BrandRevam</a>** · open to freelance & collaboration.
 
 <a href="https://hamza-janzaib.vercel.app/contact" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Status-Open_to_freelance-3FB950?style=flat-square&labelColor=0D1117" alt="Open to freelance" /></a>
 <a href="https://hamza-janzaib.vercel.app/about" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Experience-3%2B_years-3FB950?style=flat-square&labelColor=0D1117" alt="3+ years" /></a>
+<a href="https://hamza-janzaib.vercel.app/resume" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Resume-Read_more-0D1117?style=flat-square&logo=readthedocs&logoColor=3FB950" alt="Resume" /></a>
 
 ---
 
