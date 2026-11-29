@@ -1,20 +1,24 @@
 <div align="center">
 
-<img src="./assets/banner.jpg" alt="Portfolio banner" width="920" height="201" />
+  <img src="./assets/banner.jpg" alt="Hamza Janzaib — Full Stack Web & Mobile App Developer" width="920" height="216" />
 
-<br/>
-<br/>
+  <br/><br/>
 
-<img src="./assets/avatar.png" width="120" height="120" alt="Hamza Janzaib" />
+  <img src="./assets/avatar.png" width="118" height="118" alt="Hamza Janzaib" />
 
-# Hamza Janzaib
+  # Hamza Janzaib
 
-**Full-Stack Developer** · Karachi, Pakistan · 3+ years shipping web & mobile products
+  **Full-Stack Web & Mobile App Developer** · Karachi, Pakistan · BrandRevam
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-hamza--janzaib.vercel.app-3FB950?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117)](https://hamza-janzaib.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-HamzaJanzaib-3FB950?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117)](https://github.com/HamzaJanzaib)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-3FB950?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117)](https://www.linkedin.com/in/hamza-janzaib-6a6870318/)
-[![Email](https://img.shields.io/badge/Email-hbahi024@gmail.com-3FB950?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117)](mailto:hbahi024@gmail.com)
+  Turning ideas into scalable digital products — MERN, SaaS, AI & mobile.
+
+  <br/>
+
+  [![Portfolio](https://img.shields.io/badge/Portfolio-hamza--janzaib.vercel.app-3FB950?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117)](https://hamza-janzaib.vercel.app)
+  [![Resume](https://img.shields.io/badge/Resume-View_online-0D1117?style=for-the-badge&logo=readthedocs&logoColor=3FB950)](https://hamza-janzaib.vercel.app/resume)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hamza-janzaib-6a6870318/)
+  [![Email](https://img.shields.io/badge/Email-hbahi024@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hbahi024@gmail.com)
+  [![GitHub](https://img.shields.io/badge/GitHub-HamzaJanzaib-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HamzaJanzaib)
 
 </div>
 
@@ -22,75 +26,139 @@
 
 ## About
 
-I build production-grade apps with **TypeScript, React, Next.js, and Node.js** — plus React Native for mobile. Focus areas: clean system design, multi-tenant SaaS, and polished product UI.
+Passionate **Full Stack Web & Mobile** developer from **Karachi, Pakistan**. I ship production apps across **MERN**, **Next.js / NestJS**, multi-tenant **SaaS**, and **AI-powered** products — with a focus on clean system design, performance, and polish.
 
-Currently at **BrandRevam**. Open to freelance and collaboration.
+Currently building at **[BrandRevam](https://brandrevam.com)** · open to freelance & collaboration.
 
-[![Open to work](https://img.shields.io/badge/Status-Open%20to%20freelance-3FB950?style=flat-square&labelColor=0D1117)](https://hamza-janzaib.vercel.app/contact)
-[![Resume](https://img.shields.io/badge/Resume-View%20online-0D1117?style=flat-square&logo=readthedocs&logoColor=3FB950)](https://hamza-janzaib.vercel.app/resume)
+[![Status](https://img.shields.io/badge/Status-Open_to_freelance-3FB950?style=flat-square&labelColor=0D1117)](https://hamza-janzaib.vercel.app/contact)
+[![Experience](https://img.shields.io/badge/Experience-3%2B_years-3FB950?style=flat-square&labelColor=0D1117)](https://hamza-janzaib.vercel.app/about)
 
 ---
 
 ## Tech Stack
 
-**Frontend & Mobile**
+Icons via [skillicons](https://skillicons.dev) · badges use official brand colors from the resume.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=3FB950)
-![React](https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=3FB950)
-![Next.js](https://img.shields.io/badge/Next.js-0D1117?style=for-the-badge&logo=nextdotjs&logoColor=3FB950)
-![React Native](https://img.shields.io/badge/React_Native-0D1117?style=for-the-badge&logo=react&logoColor=3FB950)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=3FB950)
+### Programming & Frameworks
 
-**Backend & Data**
+<div align="center">
 
-![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=3FB950)
-![Express](https://img.shields.io/badge/Express.js-0D1117?style=for-the-badge&logo=express&logoColor=3FB950)
-![NestJS](https://img.shields.io/badge/NestJS-0D1117?style=for-the-badge&logo=nestjs&logoColor=3FB950)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=3FB950)
-![MongoDB](https://img.shields.io/badge/MongoDB-0D1117?style=for-the-badge&logo=mongodb&logoColor=3FB950)
-![Prisma](https://img.shields.io/badge/Prisma-0D1117?style=for-the-badge&logo=prisma&logoColor=3FB950)
-![Neon](https://img.shields.io/badge/Neon-0D1117?style=for-the-badge&logo=neon&logoColor=3FB950)
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,nestjs,graphql,tailwind" alt="Frameworks" />
 
-**Auth · AI · DevOps**
+</div>
 
-![better-auth](https://img.shields.io/badge/better--auth-0D1117?style=for-the-badge&logo=auth0&logoColor=3FB950)
-![Docker](https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=3FB950)
-![AWS](https://img.shields.io/badge/AWS-0D1117?style=for-the-badge&logo=amazonwebservices&logoColor=3FB950)
-![Vercel](https://img.shields.io/badge/Vercel-0D1117?style=for-the-badge&logo=vercel&logoColor=3FB950)
-![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=3FB950)
+<br/>
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+
+### Databases & ORMs
+
+<div align="center">
+
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,redis,prisma,supabase" alt="Databases" />
+
+</div>
+
+<br/>
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Neon](https://img.shields.io/badge/Neon-00E699?style=for-the-badge&logo=neon&logoColor=black)
+
+### DevOps & Cloud
+
+<div align="center">
+
+  <img src="https://skillicons.dev/icons?i=docker,nginx,kubernetes,aws,vercel,kafka,githubactions" alt="DevOps" />
+
+</div>
+
+<br/>
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)
+![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
+### AI & Tools
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![better-auth](https://img.shields.io/badge/better--auth-000000?style=for-the-badge&logo=auth0&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=for-the-badge&logo=bitbucket&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+![Zapier](https://img.shields.io/badge/Zapier-FF4A00?style=for-the-badge&logo=zapier&logoColor=white)
 
 ---
 
 ## Featured Projects
 
-From the live site → [hamza-janzaib.vercel.app/projects](https://hamza-janzaib.vercel.app/projects)
+Curated from GitHub + the [live portfolio](https://hamza-janzaib.vercel.app/projects). Stars · stack · links.
 
-| Project | Role | Stack | Link |
+| Project | Stack | Highlights | Links |
 | --- | --- | --- | --- |
-| **Book Stores Multi-Tenant E-commerce** | Backend · Jun 2025–Present | Node.js, Express, MongoDB, Docker, Zod | [View](https://hamza-janzaib.vercel.app/projects/book-stores-multi-tenant-ecommerce) |
-| **AI Mock Interview Platform** | Full-Stack · 2026 | Next.js, Prisma, PostgreSQL, Stream, GenAI | [View](https://hamza-janzaib.vercel.app/projects/ai-mock-interview-platform) |
-| **Real Estate Management App** | Mobile · 2026 | Expo, TypeScript, Supabase, Clerk | [View](https://hamza-janzaib.vercel.app/projects/real-estate-management-app) |
-| **Personal Portfolio** | Live site | Next.js 16, better-auth, Neon, Vercel | [Site](https://hamza-janzaib.vercel.app) · [Code](https://github.com/HamzaJanzaib/hamza-janzaib) |
+| **GraphQl** ★27 | TypeScript · GraphQL | Highest-starred repo — GraphQL API work | [Repo](https://github.com/HamzaJanzaib/GraphQl) |
+| **Books Stores Multi-Tenant Ecommerce** | Node · Express · MongoDB · Docker | Multi-tenant book-store API, JWT/OTP, RBAC, Swagger | [Repo](https://github.com/HamzaJanzaib/Books-Stores-Multi-Tenant-Ecommerce) · [Portfolio](https://hamza-janzaib.vercel.app/projects/book-stores-multi-tenant-ecommerce) |
+| **BooksSpine** | TypeScript · Next.js | Bookstore product line (frontend / org) | [Live](https://books-spine.vercel.app) · [Repo](https://github.com/HamzaJanzaib/books_spine) |
+| **AI Interview Platform** | Next.js · Stream · Supabase | AI questions, video interviews, bookings | [Repo](https://github.com/HamzaJanzaib/ai-interview-platform) · [Portfolio](https://hamza-janzaib.vercel.app/projects/ai-mock-interview-platform) |
+| **Kribb (Real Estate)** | React Native · Expo · TS | Property browse / search mobile app | [Repo](https://github.com/HamzaJanzaib/kribb) · [Portfolio](https://hamza-janzaib.vercel.app/projects/real-estate-management-app) |
+| **Omni Business Platform** | NestJS · PostgreSQL · K8s | Multi-tenant SaaS / microservices backend | [Repo](https://github.com/HamzaJanzaib/omni-business-platform) |
+| **AI Finance Platform** | Next.js · Prisma · Tailwind | Intelligent finance insights & tracking | [Repo](https://github.com/HamzaJanzaib/ai-finance-platform) |
+| **Slack Clone** | Next.js · Convex | Realtime channels & workspaces | [Live](https://slack-eta-kohl.vercel.app) · [Repo](https://github.com/HamzaJanzaib/slack-clone) |
+| **Social Media Planner** | Next.js · Convex · AI | Multi-tenant SocialOS scheduling SaaS | [Repo](https://github.com/HamzaJanzaib/Social-media-planer) |
+| **Postman Clone** | Next.js 15 · Prisma · WS | REST + WebSocket API client | [Repo](https://github.com/HamzaJanzaib/postman-clone-complate) |
+| **GSAP Awwwards Site** | React 19 · GSAP · Tailwind v4 | Scroll / clip-path motion showcase | [Live](https://gsap-awwwards-website-nine.vercel.app) · [Repo](https://github.com/HamzaJanzaib/GSAP-Awwwards-Website) |
+| **Personal Portfolio** | Next.js 16 · better-auth · Neon | Site, blog, admin analytics, magic link | [Live](https://hamza-janzaib.vercel.app) · [Repo](https://github.com/HamzaJanzaib/hamza-janzaib) |
 
-**Highlights**
-- Multi-tenant book-store API with JWT/OTP, RBAC, Swagger, and Docker
-- AI interview practice with video, realtime chat, and bookings
-- Property search mobile app with auth and realtime data
-- Portfolio with private admin analytics, magic-link auth, and Markdown blog
+<details>
+<summary><strong>More shipping work</strong></summary>
+
+| Project | Notes | Link |
+| --- | --- | --- |
+| Chat Application | React · Node · Socket.io realtime | [Repo](https://github.com/HamzaJanzaib/chat-application) |
+| CMS Frontend / Backend | Vite React RBAC + Express CMS API | [FE](https://github.com/HamzaJanzaib/CMS-frontend) · [BE](https://github.com/HamzaJanzaib/CMS-Backend) |
+| POS Frontend / Backend | MUI dashboard + Express POS API | [FE](https://github.com/HamzaJanzaib/pos-frontend) · [BE](https://github.com/HamzaJanzaib/pos-backend) |
+| Travel Tracker | NestJS · Prisma · PostgreSQL | [Repo](https://github.com/HamzaJanzaib/travel-tracker) |
+| DealDrop | JavaScript product experiment | [Repo](https://github.com/HamzaJanzaib/dealdrop) |
+| NestJS learning path | Basics → advanced Nest | [Repo](https://github.com/HamzaJanzaib/nest-js-basic-to-advance) |
+
+</details>
 
 ---
 
-## Explore the portfolio
+## Live portfolio
 
-| Page | URL |
-| --- | --- |
-| Home | https://hamza-janzaib.vercel.app |
+| | |
+| :--- | :--- |
+| Website | https://hamza-janzaib.vercel.app |
 | Projects | https://hamza-janzaib.vercel.app/projects |
 | Work / case studies | https://hamza-janzaib.vercel.app/work |
 | Blog | https://hamza-janzaib.vercel.app/blog |
 | Resume | https://hamza-janzaib.vercel.app/resume |
 | Contact | https://hamza-janzaib.vercel.app/contact |
-| Source | https://github.com/HamzaJanzaib/hamza-janzaib |
 
 ---
 
@@ -98,16 +166,16 @@ From the live site → [hamza-janzaib.vercel.app/projects](https://hamza-janzaib
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=HamzaJanzaib&show_icons=true&hide_border=true&bg_color=0D1117&title_color=3FB950&icon_color=3FB950&text_color=E6EDF3&ring_color=3FB950" alt="GitHub stats" />
-<img height="160" src="https://streak-stats.demolab.com/?user=HamzaJanzaib&theme=github-dark-green&hide_border=true&background=0D1117&ring=3FB950&fire=3FB950&currStreakLabel=3FB950&sideLabels=3FB950&dates=8B949E" alt="Streak" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=HamzaJanzaib&show_icons=true&hide_border=true&bg_color=0D1117&title_color=3FB950&icon_color=3FB950&text_color=E6EDF3&ring_color=3FB950&cache_seconds=1800" alt="GitHub stats" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=HamzaJanzaib&theme=github-dark-green&hide_border=true&background=0D1117&ring=3FB950&fire=3FB950&currStreakLabel=3FB950&sideLabels=3FB950&dates=8B949E&cache_seconds=1800" alt="Contribution streak" />
 
-<br/><br/>
+  <br/><br/>
 
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HamzaJanzaib&layout=compact&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=E6EDF3" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HamzaJanzaib&layout=compact&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=E6EDF3&cache_seconds=1800" alt="Top languages" />
 
-<br/><br/>
+  <br/><br/>
 
-<img width="900" src="https://ghchart.rshah.org/3FB950/HamzaJanzaib" alt="Contribution graph" />
+  <img width="900" src="https://ghchart.rshah.org/3FB950/HamzaJanzaib" alt="Contribution graph" />
 
 </div>
 
@@ -117,13 +185,13 @@ From the live site → [hamza-janzaib.vercel.app/projects](https://hamza-janzaib
 
 <div align="center">
 
-[![Website](https://img.shields.io/badge/Website-Portfolio-3FB950?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117)](https://hamza-janzaib.vercel.app)
-[![Email](https://img.shields.io/badge/Email-hbahi024@gmail.com-3FB950?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117)](mailto:hbahi024@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-hamza--janzaib-3FB950?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117)](https://www.linkedin.com/in/hamza-janzaib-6a6870318/)
-[![GitHub](https://img.shields.io/badge/GitHub-HamzaJanzaib-3FB950?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117)](https://github.com/HamzaJanzaib)
+  [![Website](https://img.shields.io/badge/Website-Portfolio-3FB950?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117)](https://hamza-janzaib.vercel.app)
+  [![Email](https://img.shields.io/badge/Email-hbahi024@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hbahi024@gmail.com)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-hamza--janzaib-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hamza-janzaib-6a6870318/)
+  [![GitHub](https://img.shields.io/badge/GitHub-HamzaJanzaib-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HamzaJanzaib)
 
-<br/>
+  <br/>
 
-**Thanks for visiting** · Full portfolio → [hamza-janzaib.vercel.app](https://hamza-janzaib.vercel.app)
+  **Thanks for visiting** · Built with Next.js · [hamza-janzaib.vercel.app](https://hamza-janzaib.vercel.app)
 
 </div>
