@@ -187,7 +187,7 @@ Stats, languages, trophies, and activity — emerald theme · cached ~30m.
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <img width="100%" src="https://github-readme-stats.vercel.app/api?username=HamzaJanzaib&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0D1117&title_color=3FB950&icon_color=3FB950&text_color=E6EDF3&ring_color=3FB950&cache_seconds=1800" alt="GitHub stats" />
+      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=HamzaJanzaib&theme=github_dark" alt="GitHub stats" />
     </td>
     <td width="50%" valign="top">
       <img width="100%" src="https://streak-stats.demolab.com/?user=HamzaJanzaib&theme=github-dark-green&hide_border=true&background=0D1117&ring=3FB950&fire=3FB950&currStreakLabel=3FB950&sideLabels=3FB950&dates=8B949E&cache_seconds=1800" alt="Contribution streak" />
@@ -198,14 +198,14 @@ Stats, languages, trophies, and activity — emerald theme · cached ~30m.
       <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HamzaJanzaib&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=E6EDF3&cache_seconds=1800" alt="Top languages" />
     </td>
     <td width="50%" valign="top" align="center">
-      <img width="100%" src="https://github-profile-trophy.vercel.app/?username=HamzaJanzaib&theme=algolia&no-frame=true&no-bg=true&column=3&margin-w=8&margin-h=4" alt="GitHub trophies" />
+      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=HamzaJanzaib&theme=github_dark&utcOffset=5" alt="Productive time stats" />
     </td>
   </tr>
 </table>
 
 ### Activity
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=HamzaJanzaib&bg_color=0D1117&color=3FB950&line=3FB950&point=E6EDF3&area=true&area_color=3FB950&hide_border=true&custom_title=Contribution%20activity" alt="Contribution activity graph" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HamzaJanzaib&theme=github_dark" alt="Contribution activity graph" />
 
 <img width="100%" src="https://ghchart.rshah.org/3FB950/HamzaJanzaib" alt="Contribution calendar" />
 
