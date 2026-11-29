@@ -1,9 +1,5 @@
 <div align="center">
 
-  <img src="./assets/banner.jpg" alt="Hamza Janzaib — Full Stack Web & Mobile App Developer" width="920" height="216" />
-
-  <br/><br/>
-
   <img src="./assets/avatar.png" width="118" height="118" alt="Hamza Janzaib" />
 
   # Hamza Janzaib
@@ -14,11 +10,11 @@
 
   <br/>
 
-  [![Portfolio](https://img.shields.io/badge/Portfolio-hamza--janzaib.vercel.app-3FB950?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117)](https://hamza-janzaib.vercel.app)
-  [![Resume](https://img.shields.io/badge/Resume-View_online-0D1117?style=for-the-badge&logo=readthedocs&logoColor=3FB950)](https://hamza-janzaib.vercel.app/resume)
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hamza-janzaib-6a6870318/)
-  [![Email](https://img.shields.io/badge/Email-hbahi024@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hbahi024@gmail.com)
-  [![GitHub](https://img.shields.io/badge/GitHub-HamzaJanzaib-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HamzaJanzaib)
+  <a href="https://hamza-janzaib.vercel.app" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-hamza--janzaib.vercel.app-3FB950?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" alt="Portfolio" /></a>
+  <a href="https://hamza-janzaib.vercel.app/resume" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Resume-View_online-0D1117?style=for-the-badge&logo=readthedocs&logoColor=3FB950" alt="Resume" /></a>
+  <a href="https://www.linkedin.com/in/hamza-janzaib-6a6870318/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:hbahi024@gmail.com"><img src="https://img.shields.io/badge/Email-hbahi024@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/HamzaJanzaib" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GitHub-HamzaJanzaib-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 </div>
 
@@ -28,10 +24,10 @@
 
 Passionate **Full Stack Web & Mobile** developer from **Karachi, Pakistan**. I ship production apps across **MERN**, **Next.js / NestJS**, multi-tenant **SaaS**, and **AI-powered** products — with a focus on clean system design, performance, and polish.
 
-Currently building at **[BrandRevam](https://brandrevam.com)** · open to freelance & collaboration.
+Currently building at **<a href="https://brandrevam.com" target="_blank" rel="noopener noreferrer">BrandRevam</a>** · open to freelance & collaboration.
 
-[![Status](https://img.shields.io/badge/Status-Open_to_freelance-3FB950?style=flat-square&labelColor=0D1117)](https://hamza-janzaib.vercel.app/contact)
-[![Experience](https://img.shields.io/badge/Experience-3%2B_years-3FB950?style=flat-square&labelColor=0D1117)](https://hamza-janzaib.vercel.app/about)
+<a href="https://hamza-janzaib.vercel.app/contact" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Status-Open_to_freelance-3FB950?style=flat-square&labelColor=0D1117" alt="Open to freelance" /></a>
+<a href="https://hamza-janzaib.vercel.app/about" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Experience-3%2B_years-3FB950?style=flat-square&labelColor=0D1117" alt="3+ years" /></a>
 
 ---
 
@@ -116,22 +112,22 @@ Icons via [skillicons](https://skillicons.dev) · badges use official brand colo
 
 ## Featured Projects
 
-Curated from GitHub + the [live portfolio](https://hamza-janzaib.vercel.app/projects). Stars · stack · links.
+Curated from GitHub + the <a href="https://hamza-janzaib.vercel.app/projects" target="_blank" rel="noopener noreferrer">live portfolio</a>. Stars · stack · links.
 
 | Project | Stack | Highlights | Links |
 | --- | --- | --- | --- |
 | **GraphQl** ★27 | TypeScript · GraphQL | Highest-starred repo — GraphQL API work | [Repo](https://github.com/HamzaJanzaib/GraphQl) |
-| **Books Stores Multi-Tenant Ecommerce** | Node · Express · MongoDB · Docker | Multi-tenant book-store API, JWT/OTP, RBAC, Swagger | [Repo](https://github.com/HamzaJanzaib/Books-Stores-Multi-Tenant-Ecommerce) · [Portfolio](https://hamza-janzaib.vercel.app/projects/book-stores-multi-tenant-ecommerce) |
-| **BooksSpine** | TypeScript · Next.js | Bookstore product line (frontend / org) | [Live](https://books-spine.vercel.app) · [Repo](https://github.com/HamzaJanzaib/books_spine) |
-| **AI Interview Platform** | Next.js · Stream · Supabase | AI questions, video interviews, bookings | [Repo](https://github.com/HamzaJanzaib/ai-interview-platform) · [Portfolio](https://hamza-janzaib.vercel.app/projects/ai-mock-interview-platform) |
-| **Kribb (Real Estate)** | React Native · Expo · TS | Property browse / search mobile app | [Repo](https://github.com/HamzaJanzaib/kribb) · [Portfolio](https://hamza-janzaib.vercel.app/projects/real-estate-management-app) |
+| **Books Stores Multi-Tenant Ecommerce** | Node · Express · MongoDB · Docker | Multi-tenant book-store API, JWT/OTP, RBAC, Swagger | [Repo](https://github.com/HamzaJanzaib/Books-Stores-Multi-Tenant-Ecommerce) · <a href="https://hamza-janzaib.vercel.app/projects/book-stores-multi-tenant-ecommerce" target="_blank" rel="noopener noreferrer">Portfolio</a> |
+| **BooksSpine** | TypeScript · Next.js | Bookstore product line (frontend / org) | <a href="https://books-spine.vercel.app" target="_blank" rel="noopener noreferrer">Live</a> · [Repo](https://github.com/HamzaJanzaib/books_spine) |
+| **AI Interview Platform** | Next.js · Stream · Supabase | AI questions, video interviews, bookings | [Repo](https://github.com/HamzaJanzaib/ai-interview-platform) · <a href="https://hamza-janzaib.vercel.app/projects/ai-mock-interview-platform" target="_blank" rel="noopener noreferrer">Portfolio</a> |
+| **Kribb (Real Estate)** | React Native · Expo · TS | Property browse / search mobile app | [Repo](https://github.com/HamzaJanzaib/kribb) · <a href="https://hamza-janzaib.vercel.app/projects/real-estate-management-app" target="_blank" rel="noopener noreferrer">Portfolio</a> |
 | **Omni Business Platform** | NestJS · PostgreSQL · K8s | Multi-tenant SaaS / microservices backend | [Repo](https://github.com/HamzaJanzaib/omni-business-platform) |
 | **AI Finance Platform** | Next.js · Prisma · Tailwind | Intelligent finance insights & tracking | [Repo](https://github.com/HamzaJanzaib/ai-finance-platform) |
-| **Slack Clone** | Next.js · Convex | Realtime channels & workspaces | [Live](https://slack-eta-kohl.vercel.app) · [Repo](https://github.com/HamzaJanzaib/slack-clone) |
+| **Slack Clone** | Next.js · Convex | Realtime channels & workspaces | <a href="https://slack-eta-kohl.vercel.app" target="_blank" rel="noopener noreferrer">Live</a> · [Repo](https://github.com/HamzaJanzaib/slack-clone) |
 | **Social Media Planner** | Next.js · Convex · AI | Multi-tenant SocialOS scheduling SaaS | [Repo](https://github.com/HamzaJanzaib/Social-media-planer) |
 | **Postman Clone** | Next.js 15 · Prisma · WS | REST + WebSocket API client | [Repo](https://github.com/HamzaJanzaib/postman-clone-complate) |
-| **GSAP Awwwards Site** | React 19 · GSAP · Tailwind v4 | Scroll / clip-path motion showcase | [Live](https://gsap-awwwards-website-nine.vercel.app) · [Repo](https://github.com/HamzaJanzaib/GSAP-Awwwards-Website) |
-| **Personal Portfolio** | Next.js 16 · better-auth · Neon | Site, blog, admin analytics, magic link | [Live](https://hamza-janzaib.vercel.app) · [Repo](https://github.com/HamzaJanzaib/hamza-janzaib) |
+| **GSAP Awwwards Site** | React 19 · GSAP · Tailwind v4 | Scroll / clip-path motion showcase | <a href="https://gsap-awwwards-website-nine.vercel.app" target="_blank" rel="noopener noreferrer">Live</a> · [Repo](https://github.com/HamzaJanzaib/GSAP-Awwwards-Website) |
+| **Personal Portfolio** | Next.js 16 · better-auth · Neon | Site, blog, admin analytics, magic link | <a href="https://hamza-janzaib.vercel.app" target="_blank" rel="noopener noreferrer">Live</a> · [Repo](https://github.com/HamzaJanzaib/hamza-janzaib) |
 
 <details>
 <summary><strong>More shipping work</strong></summary>
@@ -153,12 +149,12 @@ Curated from GitHub + the [live portfolio](https://hamza-janzaib.vercel.app/proj
 
 | | |
 | :--- | :--- |
-| Website | https://hamza-janzaib.vercel.app |
-| Projects | https://hamza-janzaib.vercel.app/projects |
-| Work / case studies | https://hamza-janzaib.vercel.app/work |
-| Blog | https://hamza-janzaib.vercel.app/blog |
-| Resume | https://hamza-janzaib.vercel.app/resume |
-| Contact | https://hamza-janzaib.vercel.app/contact |
+| Website | <a href="https://hamza-janzaib.vercel.app" target="_blank" rel="noopener noreferrer">hamza-janzaib.vercel.app</a> |
+| Projects | <a href="https://hamza-janzaib.vercel.app/projects" target="_blank" rel="noopener noreferrer">/projects</a> |
+| Work / case studies | <a href="https://hamza-janzaib.vercel.app/work" target="_blank" rel="noopener noreferrer">/work</a> |
+| Blog | <a href="https://hamza-janzaib.vercel.app/blog" target="_blank" rel="noopener noreferrer">/blog</a> |
+| Resume | <a href="https://hamza-janzaib.vercel.app/resume" target="_blank" rel="noopener noreferrer">/resume</a> |
+| Contact | <a href="https://hamza-janzaib.vercel.app/contact" target="_blank" rel="noopener noreferrer">/contact</a> |
 
 ---
 
@@ -185,13 +181,13 @@ Curated from GitHub + the [live portfolio](https://hamza-janzaib.vercel.app/proj
 
 <div align="center">
 
-  [![Website](https://img.shields.io/badge/Website-Portfolio-3FB950?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117)](https://hamza-janzaib.vercel.app)
-  [![Email](https://img.shields.io/badge/Email-hbahi024@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hbahi024@gmail.com)
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-hamza--janzaib-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hamza-janzaib-6a6870318/)
-  [![GitHub](https://img.shields.io/badge/GitHub-HamzaJanzaib-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HamzaJanzaib)
+  <a href="https://hamza-janzaib.vercel.app" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Website-Portfolio-3FB950?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" alt="Website" /></a>
+  <a href="mailto:hbahi024@gmail.com"><img src="https://img.shields.io/badge/Email-hbahi024@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/hamza-janzaib-6a6870318/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-hamza--janzaib-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/HamzaJanzaib" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GitHub-HamzaJanzaib-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
   <br/>
 
-  **Thanks for visiting** · Built with Next.js · [hamza-janzaib.vercel.app](https://hamza-janzaib.vercel.app)
+  **Thanks for visiting** · Built with Next.js · <a href="https://hamza-janzaib.vercel.app" target="_blank" rel="noopener noreferrer">hamza-janzaib.vercel.app</a>
 
 </div>
