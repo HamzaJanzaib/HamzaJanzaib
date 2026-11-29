@@ -167,33 +167,88 @@ Curated from GitHub + the <a href="https://hamza-janzaib.vercel.app/projects" ta
 
 ## Live portfolio
 
-| | |
-| :--- | :--- |
-| Website | <a href="https://hamza-janzaib.vercel.app" target="_blank" rel="noopener noreferrer">hamza-janzaib.vercel.app</a> |
-| Projects | <a href="https://hamza-janzaib.vercel.app/projects" target="_blank" rel="noopener noreferrer">/projects</a> |
-| Work / case studies | <a href="https://hamza-janzaib.vercel.app/work" target="_blank" rel="noopener noreferrer">/work</a> |
-| Blog | <a href="https://hamza-janzaib.vercel.app/blog" target="_blank" rel="noopener noreferrer">/blog</a> |
-| Resume | <a href="https://hamza-janzaib.vercel.app/resume" target="_blank" rel="noopener noreferrer">/resume</a> |
-| Contact | <a href="https://hamza-janzaib.vercel.app/contact" target="_blank" rel="noopener noreferrer">/contact</a> |
+<div align="center">
+
+<a href="https://hamza-janzaib.vercel.app" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Home-hamza--janzaib.vercel.app-3FB950?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" alt="Home" /></a>
+<a href="https://hamza-janzaib.vercel.app/projects" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Projects-Case_work-0D1117?style=for-the-badge&logo=folder&logoColor=3FB950" alt="Projects" /></a>
+<a href="https://hamza-janzaib.vercel.app/work" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Work-Clients-0D1117?style=for-the-badge&logo=briefcase&logoColor=3FB950" alt="Work" /></a>
+<a href="https://hamza-janzaib.vercel.app/blog" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Blog-Articles-0D1117?style=for-the-badge&logo=hashnode&logoColor=3FB950" alt="Blog" /></a>
+<a href="https://hamza-janzaib.vercel.app/resume" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Resume-PDF_/_online-0D1117?style=for-the-badge&logo=readthedocs&logoColor=3FB950" alt="Resume" /></a>
+<a href="https://hamza-janzaib.vercel.app/contact" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Contact-Hire_me-3FB950?style=for-the-badge&logo=maildotru&logoColor=white&labelColor=0D1117" alt="Contact" /></a>
+
+</div>
 
 ---
 
 ## GitHub Stats
 
-<div align="center">
+Stats, languages, trophies, and activity — emerald theme · cached ~30m.
 
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=HamzaJanzaib&show_icons=true&hide_border=true&bg_color=0D1117&title_color=3FB950&icon_color=3FB950&text_color=E6EDF3&ring_color=3FB950&cache_seconds=1800" alt="GitHub stats" />
-  <img height="165" src="https://streak-stats.demolab.com/?user=HamzaJanzaib&theme=github-dark-green&hide_border=true&background=0D1117&ring=3FB950&fire=3FB950&currStreakLabel=3FB950&sideLabels=3FB950&dates=8B949E&cache_seconds=1800" alt="Contribution streak" />
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <img width="100%" src="https://github-readme-stats.vercel.app/api?username=HamzaJanzaib&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0D1117&title_color=3FB950&icon_color=3FB950&text_color=E6EDF3&ring_color=3FB950&cache_seconds=1800" alt="GitHub stats" />
+    </td>
+    <td width="50%" valign="top">
+      <img width="100%" src="https://streak-stats.demolab.com/?user=HamzaJanzaib&theme=github-dark-green&hide_border=true&background=0D1117&ring=3FB950&fire=3FB950&currStreakLabel=3FB950&sideLabels=3FB950&dates=8B949E&cache_seconds=1800" alt="Contribution streak" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HamzaJanzaib&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=E6EDF3&cache_seconds=1800" alt="Top languages" />
+    </td>
+    <td width="50%" valign="top" align="center">
+      <img width="100%" src="https://github-profile-trophy.vercel.app/?username=HamzaJanzaib&theme=algolia&no-frame=true&no-bg=true&column=3&margin-w=8&margin-h=4" alt="GitHub trophies" />
+    </td>
+  </tr>
+</table>
 
-  <br/><br/>
+### Activity
 
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HamzaJanzaib&layout=compact&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=E6EDF3&cache_seconds=1800" alt="Top languages" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=HamzaJanzaib&bg_color=0D1117&color=3FB950&line=3FB950&point=E6EDF3&area=true&area_color=3FB950&hide_border=true&custom_title=Contribution%20activity" alt="Contribution activity graph" />
 
-  <br/><br/>
+<img width="100%" src="https://ghchart.rshah.org/3FB950/HamzaJanzaib" alt="Contribution calendar" />
 
-  <img width="900" src="https://ghchart.rshah.org/3FB950/HamzaJanzaib" alt="Contribution graph" />
+### Highlighted repositories
 
-</div>
+<table width="100%">
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/HamzaJanzaib/GraphQl" target="_blank" rel="noopener noreferrer">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=HamzaJanzaib&repo=GraphQl&hide_border=true&bg_color=0D1117&title_color=3FB950&icon_color=3FB950&text_color=E6EDF3&cache_seconds=1800" alt="GraphQl" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/HamzaJanzaib/hamza-janzaib" target="_blank" rel="noopener noreferrer">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=HamzaJanzaib&repo=hamza-janzaib&hide_border=true&bg_color=0D1117&title_color=3FB950&icon_color=3FB950&text_color=E6EDF3&cache_seconds=1800" alt="hamza-janzaib" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/HamzaJanzaib/Books-Stores-Multi-Tenant-Ecommerce" target="_blank" rel="noopener noreferrer">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=HamzaJanzaib&repo=Books-Stores-Multi-Tenant-Ecommerce&hide_border=true&bg_color=0D1117&title_color=3FB950&icon_color=3FB950&text_color=E6EDF3&cache_seconds=1800" alt="Books Stores Multi-Tenant Ecommerce" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/HamzaJanzaib/ai-interview-platform" target="_blank" rel="noopener noreferrer">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=HamzaJanzaib&repo=ai-interview-platform&hide_border=true&bg_color=0D1117&title_color=3FB950&icon_color=3FB950&text_color=E6EDF3&cache_seconds=1800" alt="AI Interview Platform" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/HamzaJanzaib/kribb" target="_blank" rel="noopener noreferrer">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=HamzaJanzaib&repo=kribb&hide_border=true&bg_color=0D1117&title_color=3FB950&icon_color=3FB950&text_color=E6EDF3&cache_seconds=1800" alt="kribb" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/HamzaJanzaib/slack-clone" target="_blank" rel="noopener noreferrer">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=HamzaJanzaib&repo=slack-clone&hide_border=true&bg_color=0D1117&title_color=3FB950&icon_color=3FB950&text_color=E6EDF3&cache_seconds=1800" alt="slack-clone" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -201,13 +256,20 @@ Curated from GitHub + the <a href="https://hamza-janzaib.vercel.app/projects" ta
 
 <div align="center">
 
-  <a href="https://hamza-janzaib.vercel.app" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Website-Portfolio-3FB950?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" alt="Website" /></a>
-  <a href="mailto:hbahi024@gmail.com"><img src="https://img.shields.io/badge/Email-hbahi024@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/hamza-janzaib-6a6870318/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-hamza--janzaib-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/HamzaJanzaib" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GitHub-HamzaJanzaib-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://hamza-janzaib.vercel.app" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Website-Portfolio-3FB950?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" alt="Website" /></a>
+<a href="https://hamza-janzaib.vercel.app/resume" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Resume-Online-0D1117?style=for-the-badge&logo=readthedocs&logoColor=3FB950" alt="Resume" /></a>
+<a href="https://hamza-janzaib.vercel.app/contact" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Contact-Let's_talk-3FB950?style=for-the-badge&logo=maildotru&logoColor=white&labelColor=0D1117" alt="Contact" /></a>
+<a href="mailto:hbahi024@gmail.com"><img src="https://img.shields.io/badge/Email-hbahi024@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/hamza-janzaib-6a6870318/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-hamza--janzaib-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.facebook.com/hamza.janzaib.3" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Facebook-hamza.janzaib.3-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+<a href="https://github.com/HamzaJanzaib" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GitHub-HamzaJanzaib-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
-  <br/>
+<br/>
 
-  **Thanks for visiting** · Built with Next.js · <a href="https://hamza-janzaib.vercel.app" target="_blank" rel="noopener noreferrer">hamza-janzaib.vercel.app</a>
+<img src="https://komarev.com/ghpvc/?username=HamzaJanzaib&label=Profile%20views&color=3FB950&style=for-the-badge" alt="Profile views" />
+
+<br/>
+
+**Thanks for visiting** · Open to freelance & collaboration · <a href="https://hamza-janzaib.vercel.app" target="_blank" rel="noopener noreferrer">hamza-janzaib.vercel.app</a>
 
 </div>
